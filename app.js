@@ -1,2 +1,2 @@
 /*test correction*/
-const ville='saint-etienne';
+const ville='lyon';
